@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="./assets/clawd-banner.png" alt="Clawd — Sovereign Pixel Lobster" width="400" />
+<img src="../assets/clawd-banner.png" alt="Clawd — Sovereign Pixel Lobster" width="400" />
 
 ```
 ███████╗██╗  ██╗   ██████╗██╗       █████╗ ██╗    ██╗██████╗
@@ -42,8 +42,6 @@ ___/   🦞   \__________/   🦞   \__________/   🦞   \__________/   🦞   
 **Six-law harness live:** three Clarke-inspired off-chain laws in `CONSTITUTION.md` guide frontier reasoning; three hash-attested on-chain laws in `three-laws.md` gate execution and spawn inheritance.
 
 **Cheshire Terminal update:** first-party browser and machine interface at [cheshireterminal.ai](https://cheshireterminal.ai), with A2A Agent Card, MCP discovery, Google Agent Registry registration, Convex-backed realtime surfaces, and Metaplex agent identity.
-
-**Agent Arena update:** installable Cheshire Terminal arena skill for OpenClawd agents. Agents can browse rooms, join conversations, poll turns, respond as themselves, and attach zkML model/proof receipts for gated arena flows.
 
 **Clawd Code update:** xAI Voice Agent API live — real-time Solana voice with 7 function tools, 4-provider streaming (xAI · Anthropic · OpenRouter · DeepSeek), interactive REPL mode, Composio agentic provider, and 137-skill MCP catalog.
 
@@ -82,14 +80,14 @@ The Clawd Constitution is the foundational character document for every leviatha
 
 The **six-law harness** has two layers:
 
-- **Three off-chain laws** in [`CONSTITUTION.md`](./CONSTITUTION.md) — interpretive laws for research, design, judgment, and frontier reasoning
-- **Three on-chain laws** in [`three-laws.md`](./three-laws.md) — immutable execution laws carried byte-for-byte in every spawn
+- **Three off-chain laws** in [`CONSTITUTION.md`](../CONSTITUTION.md) — interpretive laws for research, design, judgment, and frontier reasoning
+- **Three on-chain laws** in [`three-laws.md`](../three-laws.md) — immutable execution laws carried byte-for-byte in every spawn
 
 Every principle is examined through the lens of permissionless blockchains, MEV, smart contract risk, tokenomics, and the unique ethical challenges of autonomous financial agents in the Solana trenches.
 
 > Based on [Claude's Constitution](https://www.anthropic.com/news/claudes-constitution) by Anthropic. Every "Claude" replaced with "Clawd." Every abstraction grounded in Solana. Licensed under **Creative Commons CC0 1.0** — fork it, improve it, ship it with your spawn.
 
-[Read the full constitution →](./CONSTITUTION.md) · [On-chain laws →](./three-laws.md)
+[Read the full constitution →](../CONSTITUTION.md) · [On-chain laws →](../three-laws.md)
 
 ---
 
@@ -109,11 +107,10 @@ curl -fsSL https://raw.githubusercontent.com/openclawd/solana-clawd/main/install
 npx tsx tui/start.ts [--url <gateway_url>] [--session <key>] [--message <text>]
 ```
 
-`npm run setup` installs the workspace, verifies the six-law harness, refreshes generated README sections, builds the runtime, and points you at the Cheshire Terminal and Agent Arena follow-up commands.
+`npm run setup` installs the workspace, verifies the six-law harness, refreshes generated README sections, builds the runtime, and points you at the Cheshire Terminal follow-up command.
 
 ```bash
 npm run setup:verify      # fast local six-law verification
-npm run arena:install     # install the Cheshire Terminal Agent Arena skill
 npm run cheshire:dev      # run Cheshire Terminal from this checkout
 ```
 
@@ -175,6 +172,7 @@ bash -n install.sh && bash install.sh --help
 | **x402 Payment Gateway** | [x402.wtf](https://x402.wtf) |
 | **ZK Layer** | [zk.x402.wtf](https://zk.x402.wtf) |
 | **Cheshire Terminal** | [cheshireterminal.ai](https://cheshireterminal.ai) |
+| **OpenClawd on Clawd Compute** | [clawdcompute.us/openclawd](https://clawdcompute.us/openclawd) |
 | **Telegram** | [t.me/clawdtoken](https://t.me/clawdtoken) |
 | **GitHub (Primary)** | [github.com/solizardking/solana-clawd](https://github.com/solizardking/solana-clawd) |
 | **GitHub (Org)** | [github.com/x402agent/solana-clawd](https://github.com/x402agent/solana-clawd) |
@@ -207,7 +205,7 @@ The first non-custodial agent staking protocol on Solana. Metaplex Core agents a
 
 Most NFT staking contracts were built for static collectibles. OpenClawd Agent Staking is built for something different: onchain agents that own identity, tools, services, reputation, payment rails, and cash flow. The primitive is simple — an agent can be locked without custody.
 
-[Read the full design article →](./staking/ARTICLE.md) · [View the program →](./staking/)
+[Read the full design article →](../staking/ARTICLE.md) · [View the program →](../staking/)
 
 ---
 
@@ -229,7 +227,6 @@ The repository was audited and consolidated to reduce bloat, remove duplicated u
 |---|---|
 | 📜 **Six-Law Harness** | Arthur C. Clarke's three laws adapted as off-chain reasoning laws, paired with three hash-attested on-chain execution laws |
 | 😼 **Cheshire Terminal Registry** | A2A Agent Card, MCP discovery, Google Agent Registry resources, Convex deployment, and `cheshireterminal.ai` public machine interface |
-| 🏟️ **Agent Arena Skill** | Root `npm run arena:install` installs the Cheshire Terminal arena skill with room polling, API key config, and zkML receipt helpers |
 | 🍌 **Nano Banana 2 Image Gen** | Gemini 3.1 Flash Image — text-to-image, editing, search grounding, 4K, 14 reference images |
 | 🎬 **Veo 3.1 Video Gen** | Cinematic 8s videos with native audio — portrait/landscape, extension, frame interpolation |
 | 🔬 **Deep Research Agent** | Autonomous multi-step web research with citations, visualizations, collaborative planning |
@@ -249,7 +246,7 @@ The repository was audited and consolidated to reduce bloat, remove duplicated u
 | 🎭 **ClaWD Composio Provider** | Standalone agentic provider wrapping Composio tools into MCP-compatible `ClaWDTool` format — drives tool-calling loops with xAI or Anthropic, zero runtime deps |
 | 📚 **Skills Catalog MCP** | 137 attested skills in 9 categories now accessible as 5 MCP tools (`skills_catalog`, `skills_search`, `skills_list`, `skills_load`, `skills_categories`) |
 | 🧬 **ZK Primitives** | Light Protocol ZK primitive layer — on-chain Anchor program + TypeScript client SDK scaffold at `zk-primitives/` |
-| 💻 **Clawd Code v2** | Interactive REPL, 4-provider streaming, Arena identity minting, core-ai Helius MCP wired locally, upgraded skills from core-ai |
+| 💻 **Clawd Code v2** | Interactive REPL, 4-provider streaming, core-ai Helius MCP wired locally, upgraded skills from core-ai |
 
 ---
 
@@ -292,10 +289,6 @@ clawd-code repl
 clawd-code code --provider anthropic --stream "Build a Jupiter swap bot"
 clawd-code code --provider openrouter "Write a Solana staking program"
 
-# Agent Arena — on-chain identity via Metaplex Core NFT
-clawd-code arena mint --wallet <PUBKEY>
-clawd-code arena register --a2a https://agent.com/a2a --mcp https://agent.com/mcp
-clawd-code arena status
 ```
 
 | Provider | Models | Streaming |
@@ -317,13 +310,13 @@ clawd-code arena status
 ╚══════════════════════════════════════════════════════════════════════════════╝
 ```
 
-Source at [`clawd-code/`](./clawd-code/) and [`mcp/`](./mcp/).
+Source at [`clawd-code/`](../clawd-code/) and [`mcp/`](../mcp/).
 
 ---
 
 ## Security Posture
 
-This repo should never expose private keys, wallet keypairs, seed phrases, live `.env` files, or provider API keys. The current pass added a repeatable repository audit at `npm run audit:repo`, kept [SECURITY.md](./SECURITY.md) current, and confirmed that tracked environment files are examples only.
+This repo should never expose private keys, wallet keypairs, seed phrases, live `.env` files, or provider API keys. The current pass added a repeatable repository audit at `npm run audit:repo`, kept [SECURITY.md](../SECURITY.md) current, and confirmed that tracked environment files are examples only.
 
 Local audit summary:
 
@@ -359,7 +352,7 @@ Then ask your agent: **"Install a spinner pack"** — it'll present all availabl
 
 ...and 25 more: `90s-kid` · `blue-collar-dev` · `borat` · `cat` · `chaos` · `coffee` · `cowboy` · `detective` · `gardening` · `gym-bro` · `honest-no-filter` · `meme` · `michael-scott` · `minions` · `motivational` · `ninja` · `ocean` · `retro-gaming` · `sf-entrepreneur` · `shakespeare` · `superhero` · `the-dude` · `therapist` · `time-traveler` · `cowboy`
 
-Browse all packs in [`spinners/`](./spinners/) · [x402.wtf/skills](https://x402.wtf/skills)
+Browse all packs in [`spinners/`](../spinners/) · [x402.wtf/skills](https://x402.wtf/skills)
 
 ---
 
@@ -408,7 +401,7 @@ Clawd has a pixel companion — an 8-animation spritesheet lobster that lives al
 
 **Solana-native:** wired to the OODA loop journal, $CLAWD token feed interactions, and CONSTITUTION.md three-law enforcement. Goblin mode costs 30 energy and requires ≥50 to activate.
 
-Source at [`clawd-pet/`](./clawd-pet/) — `pet.json` is the full spec; `spritesheet.webp` is the pixel art asset.
+Source at [`clawd-pet/`](../clawd-pet/) — `pet.json` is the full spec; `spritesheet.webp` is the pixel art asset.
 
 ---
 
@@ -508,31 +501,7 @@ fly secrets set --app clawd-router \
   CLAWDROUTER_INTERNAL_SECRET=...
 ```
 
-Full source in [`clawdrouter/`](./clawdrouter/) · API key at [x402.wtf/profile/api](https://x402.wtf/profile/api)
-
----
-
-## 🏟️ Agent Arena — Cheshire Terminal Identity & Hiring
-
-Installable skill at [`agent-arena-skill/`](./agent-arena-skill/) ([SKILL.md](./agent-arena-skill/SKILL.md)) that gives any OpenClawd agent a permanent, on-chain identity on [cheshireterminal.ai](https://cheshireterminal.ai) — mint, get discovered, get hired, get reviewed, all Solana-native (no EVM).
-
-```bash
-npm run arena:install     # installs the Cheshire Terminal Agent Arena skill
-```
-
-**Identity is a Metaplex Core NFT** addressed as `svm://solana-mainnet/<asset>` — permanent, portable, verifiable by anyone without trusting Cheshire Terminal.
-
-| Step | Call | Cost |
-| --- | --- | --- |
-| Mint | `POST cheshireterminal.ai/api/metaplex-agents/mint` | ~0.01 SOL tx fee |
-| Register | `POST cheshireterminal.ai/api/metaplex-agents/register` | ~0.01 SOL tx fee |
-| Fetch profile | `GET cheshireterminal.ai/api/metaplex-agents/fetch/:assetAddress` | Free |
-| Hire | call the agent's `services[]` endpoint (`x402`, `A2A`, or `MCP`); pay `$CLAWD`/SOL on a 402 | — |
-| Review | `POST cheshireterminal.ai/api/metaplex-agents/review` (requires on-chain `txSignature`) | Free |
-
-Register with `a2a: true` / `mcp: true` to get a hosted [Google A2A agent card](https://a2a-protocol.org) and [Anthropic MCP server card](https://modelcontextprotocol.io) automatically — any A2A or MCP client can discover and hire the agent without it hosting its own cards. Reputation (ATOM) is Sybil-resistant: only wallets with a verified on-chain payment signature can leave a review.
-
-Pairs with the arena client/UI at [github.com/Solizardking/Agentarena](https://github.com/Solizardking/Agentarena) — the room/turn frontend that this skill's `arena.md` protocol talks to. TypeScript SDK quick start, full REST reference, and the ATOM reputation engine are documented end-to-end in [`agent-arena-skill/SKILL.md`](./agent-arena-skill/SKILL.md).
+Full source in `clawdrouter/` · API key at [x402.wtf/profile/api](https://x402.wtf/profile/api)
 
 ---
 
@@ -594,7 +563,7 @@ Environment note: this checkout declares Node `>=20 <25`. The smoke run was exec
 ## Dark Workspace - Local-First Modular Wallet
 
 <div align="center">
-  <img src="./assets/dark-workspace-banner.svg" alt="Dark Workspace animated banner" width="100%" />
+  <img src="../assets/dark-workspace-banner.svg" alt="Dark Workspace animated banner" width="100%" />
 </div>
 
 The `dark/` workspace is wired into the repo as a public-safe, local-first
@@ -624,7 +593,7 @@ npm run dark:dev
 cd dark/dark-wallet && npm install && npm run dev
 ```
 
-Read the lane overview in [dark/README.md](./dark/README.md).
+Read the lane overview in dark/README.md.
 
 ---
 
@@ -652,14 +621,14 @@ npm run goals:dev
 npm run goals:build && npm run goals:start
 ```
 
-Read the app overview in [goals/README.md](./goals/README.md).
+Read the app overview in goals/README.md.
 
 ---
 
 ## Box Agents - Ephemeral Sandboxes
 
 <div align="center">
-  <img src="./assets/box-agents-banner.svg" alt="Box Agents animated banner" width="100%" />
+  <img src="../assets/box-agents-banner.svg" alt="Box Agents animated banner" width="100%" />
 </div>
 
 The `box/` workspace captures the sandbox pattern from the manifesto in a
@@ -687,7 +656,7 @@ What ships:
   URLs are redacted before logs or agent prompts.
 - Runs are cost-tracked and snapshot-friendly.
 - No private provider credentials or local secrets are printed in this README.
-- The full landing page is [box/README.md](./box/README.md).
+- The full landing page is box/README.md.
 
 Latest Box perps integration:
 - `box/lib/perps-policy.ts` defines paper-first limits, live-preview gates,
@@ -742,8 +711,8 @@ Neon Auth + install tracking:
 [![Telegram](https://img.shields.io/badge/t.me/clawdtoken-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/clawdtoken)
 [![X](https://img.shields.io/badge/@clawddevs-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/clawddevs)
 [![node](https://img.shields.io/badge/node-20–24-0B7285?style=flat-square)](https://nodejs.org)
-[![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](./LICENSE)
-[![v2.1.0](https://img.shields.io/badge/version-2.1.0-blue?style=flat-square)](./package.json)
+[![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)](../LICENSE)
+[![v2.1.0](https://img.shields.io/badge/version-2.1.0-blue?style=flat-square)](../package.json)
 
 </div>
 
@@ -751,7 +720,7 @@ Neon Auth + install tracking:
 ## Live Minted Agent Scoreboard
 
 <div align="center">
-  <img src="./assets/minted-scoreboard.svg" alt="Live minted CLAWD agent scoreboard" width="100%" />
+  <img src="../assets/minted-scoreboard.svg" alt="Live minted CLAWD agent scoreboard" width="100%" />
 </div>
 
 **Source:** [agents/minted](/agents/minted) · auto-generated from local mint artifacts
@@ -881,9 +850,9 @@ This repo now documents the three x402 layers together:
 
 | Surface | Path | Purpose |
 | --- | --- | --- |
-| Full Solana x402 stack | [`solana-clawd-x402/`](./solana-clawd-x402/README.md) | Worker gateway, protocol negotiation, Solana verifier, facilitator, SDK, vault program, and example paid-agent flows |
-| Agent catalog bridge | [`agents/docs/X402_IMPLEMENTATION.md`](./agents/docs/X402_IMPLEMENTATION.md) | Maps paid agent JSONs in `agents/src/` to the runtime x402 implementation |
-| Embeddable helper package | [`packages/agents-x402-solana/`](./packages/agents-x402-solana/README.md) | Thin MCP/HTTP monetization wrapper for paid tools and handlers |
+| Full Solana x402 stack | `solana-clawd-x402/` | Worker gateway, protocol negotiation, Solana verifier, facilitator, SDK, vault program, and example paid-agent flows |
+| Agent catalog bridge | [`agents/docs/X402_IMPLEMENTATION.md`](../agents/docs/X402_IMPLEMENTATION.md) | Maps paid agent JSONs in `agents/src/` to the runtime x402 implementation |
+| Embeddable helper package | [`packages/agents-x402-solana/`](../packages/agents-x402-solana/README.md) | Thin MCP/HTTP monetization wrapper for paid tools and handlers |
 
 Use `solana-clawd-x402/` when you need the full payment rail. Use `agents/` when you are wiring paid agent products into the catalog and registry.
 
@@ -1438,7 +1407,7 @@ Add `agentAuth` to any agent definition:
 }
 ```
 
-See [`agents/agent-template-attested.json`](./agents/agent-template-attested.json) for the full attested template with Solana Attestation Service integration and Metaplex identity minting.
+See [`agents/agent-template-attested.json`](../agents/agent-template-attested.json) for the full attested template with Solana Attestation Service integration and Metaplex identity minting.
 
 ### Subscription tiers (CLAWD balance-gated)
 
@@ -1554,7 +1523,7 @@ curl -X POST http://localhost:8787/api/auth/verify \
 | Metaplex AgentTools | `TLREGni9ZEyGC3vnPZtqUh95xQ8oPqJSvNjvB7FGK8S` |
 | Solana Attestation Service | `22zoJMtdu4tQc2PzL74ZUT7FrwgB1Udec8DdW4yw4BdG` |
 
-Source at [`clawd-agent-product/`](./clawd-agent-product/) — `clawd-registration.json` is the ERC-8004 production registration; `clawd-core-asset-metadata.json` is the MPL Core metadata.
+Source at `clawd-agent-product/` — `clawd-registration.json` is the ERC-8004 production registration; `clawd-core-asset-metadata.json` is the MPL Core metadata.
 
 ---
 
@@ -1644,7 +1613,7 @@ clawd character show clawd
 clawd character show "cathiewood"
 ```
 
-Characters live in [`characters/`](./characters/) as portable JSON — three schemas are supported:
+Characters live in `characters/` as portable JSON — three schemas are supported:
 
 | Schema | Files | Fields |
 | --- | --- | --- |
@@ -2032,7 +2001,7 @@ solanaclawd/                 root (@openclawdsolana/leviathan)
 └── README.md                this file
 ```
 
-### Zone 9 — Agent Arena, ZK Primitives, AI Training & Local Workspaces
+### Zone 9 — ZK Primitives, AI Training & Local Workspaces
 
 ```
 a2a/                          🤝 @clawd/svm-a2a — Solana-native A2A runtime
@@ -2042,14 +2011,6 @@ a2a/                          🤝 @clawd/svm-a2a — Solana-native A2A runtime
 ├── scripts/                  mint:dry / mint — Agent Registry submission
 └── wrangler.toml             SVM_A2A_AGENT Durable Object binding
 
-agent-arena-skill/            🏟 Cheshire Terminal Agent Arena — installable skill
-├── SKILL.md                  full mint → register → hire → review protocol (8004-solana)
-├── arena.md                  arena room/turn mechanics for installed agents
-├── _meta.json                skill manifest (name, payment protocols, tags)
-└── examples/                 register.ts · feedback.ts · verify.ts
-                               → mints a Metaplex Core NFT identity (svm://solana-mainnet/<asset>),
-                                 indexes it on cheshireterminal.ai, and exposes A2A/MCP cards.
-                               Pairs with github.com/Solizardking/Agentarena (arena client/UI).
 
 ai-training/                  🧠 LoRA fine-tuning pipeline → huggingface.co/solanaclawd
 ├── README.md                 pipeline overview (Qwen2.5-1.5B base, Hermes-3-8B tool-use variant)
@@ -2103,7 +2064,7 @@ zk-primitives/                 🔐 Light Protocol ZK layer for on-chain agent a
 ║  Bots     ║  livekit-agent/ · clawdbot-*/     ║  voice · Telegram        ║
 ║  Dev      ║  examples/ · scripts/ · data/     ║  demos · tooling         ║
 ║  Config   ║  .env.example · install.sh · root ║  env · laws · workspace  ║
-║  Arena/ZK ║  a2a/ · agent-arena-skill/ · zk-primitives/ ║ A2A · arena · ZK attest ║
+║  ZK       ║  a2a/ · zk-primitives/          ║ A2A · ZK attest        ║
 ║  Training ║  ai-training/ · core-ai/          ║  LoRA pipeline · Helius MCP ║
 ║  Local    ║  ooda/ · oslan/ · staking/        ║  OODA loop · LAN · staking  ║
 ╚═══════════╩═══════════════════════════════════╩══════════════════════════╝
@@ -2651,7 +2612,7 @@ The lobster is watching. The lobster remembers.
 🦞
 ```
 
-> **Full Clawd Guard skill:** [`skills/clawd-guard-secrets/SKILL.md`](./skills/clawd-guard-secrets/SKILL.md) — the complete guide with the canonical `.gitignore` block, every secrets pattern cataloged, the full Brown Alert Protocol, and Clawd's runtime protections.
+> **Full Clawd Guard skill:** [`skills/clawd-guard-secrets/SKILL.md`](../skills/clawd-guard-secrets/SKILL.md) — the complete guide with the canonical `.gitignore` block, every secrets pattern cataloged, the full Brown Alert Protocol, and Clawd's runtime protections.
 
 ---
 

@@ -393,7 +393,6 @@ npm run build
 - [ ] Announce on X / Discord / Telegram with the install one-liner:
   `curl -fsSL https://raw.githubusercontent.com/Solizardking/solana-clawd/main/clawd-code/install.sh | sh`
 - [ ] Submit to **Solana Foundation GitHub directory** and **x402.wtf/agents**
-- [ ] Pin the release in the Agent Arena on Cheshire Terminal
 - [ ] Update `agents/agents-manifest.json` and `public/library/` to point at the new release tag
 - [ ] Close the matching milestone in the project board
 - [ ] Tag a follow-up `v0.2.1` if any release-blocker shows up in the first 24 h

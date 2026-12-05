@@ -33,7 +33,7 @@ async function main() {
   }
 
   // Verify essential Clawd Code commands are present
-  const essential = ['help', 'wallet', 'perps', 'config', 'arena']
+  const essential = ['help', 'wallet', 'perps', 'config']
   const commandNames = new Set(commands.map(c => c.name))
   const missing = essential.filter(n => !commandNames.has(n))
 
@@ -46,7 +46,7 @@ async function main() {
 
   // Check Clawd-specific commands
   const clawdSpecific = commands.filter(
-    c => c.name.startsWith('clawd') || c.name === 'perps' || c.name === 'wallet' || c.name === 'arena'
+    c => c.name.startsWith('clawd') || c.name === 'perps' || c.name === 'wallet'
   )
 
   if (clawdSpecific.length > 0) {

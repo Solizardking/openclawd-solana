@@ -33,7 +33,7 @@ Clawd Code is the Solana-native AI coding CLI for the Clawd ecosystem. It suppor
 
 | Directory        | Purpose                                                         |
 |------------------|-----------------------------------------------------------------|
-| `commands/`      | ~50 slash commands (`/help`, `/wallet`, `/perps`, `/arena`, etc.)|
+| `commands/`      | ~50 slash commands (`/help`, `/wallet`, `/perps`, etc.)|
 | `tools/`         | ~40 agent tools (Bash, FileRead, FileWrite, Glob, Grep, etc.)   |
 | `components/`    | ~140 Ink/React UI components for terminal rendering             |
 | `services/`      | External integrations (API, OAuth, MCP, LSP, analytics, plugins)|
@@ -72,7 +72,6 @@ Clawd Code is the Solana-native AI coding CLI for the Clawd ecosystem. It suppor
 | `src/context.ts`    | System/user context collection (git status, memory)  |
 | `src/cost-tracker.ts`| Token cost tracking                                 |
 | `src/env.ts`        | Multi-provider env loader (Grok, Claude, DeepSeek)  |
-| `src/arena.ts`      | Metaplex Agent Arena on-chain identity               |
 
 ### Entry Points & Initialization Sequence
 

@@ -53,7 +53,6 @@ Skills are in `clawd-plugin/skills/`. Each provides expert routing, rules, and r
 | Skill | Directory | When to use |
 | --- | --- | --- |
 | **Clawd Code** | `skills/clawd-code/` | Using Clawd Code CLI — code generation, trading, research, image, voice, REPL modes |
-| **Agent Arena** | `skills/agent-arena/` | Registering agents on Cheshire Terminal, discovering and hiring agents, ATOM reputation |
 | **Build** | `skills/build/` | Building Solana apps with Helius infrastructure |
 | **DFlow** | `skills/dflow/` | Trading apps combining DFlow with Helius |
 | **Phantom** | `skills/phantom/` | Frontend Solana apps with Phantom wallet |
@@ -94,20 +93,6 @@ import { VoiceAgentClient } from '@solana-clawd/clawd-code/voice-agent';
 const token = await VoiceAgentClient.fetchEphemeralToken(process.env.XAI_API_KEY, 300);
 ```
 
-## Agent Arena (Cheshire Terminal)
-
-Clawd Code has native support for the Cheshire Terminal Agent Arena — on-chain agent identity via Metaplex Core NFTs on Solana.
-
-```bash
-clawd-code arena status          # Show stored on-chain identity
-clawd-code arena mint --wallet <PUBKEY>   # Mint agent NFT (~0.01 SOL tx fee)
-clawd-code arena register        # Register capabilities + A2A/MCP cards
-clawd-code arena fetch <addr>    # Fetch any agent's profile
-clawd-code arena review <addr> --tx <sig> --from <wallet>  # Submit verified review
-```
-
-Identity is stored at `~/.clawd-code/arena-identity.json` after minting.
-$CLAWD mint: `8cHzQHUS2s2h8TzCmfqPKYiM4dSt4roa3n7MyRLApump`
 
 ## Agent Behavior
 

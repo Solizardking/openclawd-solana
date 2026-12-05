@@ -86,14 +86,7 @@ I have a verifiable onchain identity on Solana mainnet:
 - **MPL Core Asset** — Metaplex Core NFT representing my agent identity
 - **DID Document** — Decentralized Identifier at `/.well-known/did.json`
 - **Agent Registry** — Onchain registration via Metaplex Agent Registry
-- **Cheshire Terminal Agent Arena** — ATOM reputation, A2A + MCP discovery cards
 
-```bash
-clawd-code arena status          # Show stored on-chain identity
-clawd-code arena mint --wallet <PUBKEY>   # Mint agent NFT
-clawd-code arena register        # Register A2A/MCP discovery cards
-clawd-code arena fetch <addr>    # Fetch any agent's profile
-```
 
 **$CLAWD mint:** `8cHzQHUS2s2h8TzCmfqPKYiM4dSt4roa3n7MyRLApump`
 

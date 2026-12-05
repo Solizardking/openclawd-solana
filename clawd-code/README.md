@@ -40,7 +40,6 @@ clawd-code funding
 clawd-code trade "funding rate on SOL perps"
 clawd-code research --agents 16 "Solana perps funding arb"
 clawd-code repl
-clawd-code arena status
 ```
 
 ## Commands
@@ -58,7 +57,6 @@ clawd-code arena status
 | `clawd-code voice "<text>"` | Generate voice via local TTS or xAI Voice Agent API |
 | `clawd-code voice --agent` | Real-time Solana voice agent (requires `XAI_API_KEY`, Node 22+) |
 | `clawd-code repl` | Interactive multi-turn conversation REPL |
-| `clawd-code arena <subcommand>` | Agent Arena — on-chain identity, discovery, reputation |
 | `clawd-code verify` | Run environment checks |
 
 Slash aliases such as `clawd-code /wallet create` and `clawd-code /perps` still
@@ -246,51 +244,6 @@ For ephemeral token generation (browser/mobile clients):
 import { VoiceAgentClient } from '@solana-clawd/clawd-code/voice-agent';
 const token = await VoiceAgentClient.fetchEphemeralToken(process.env.XAI_API_KEY, 300);
 ```
-
-## Agent Arena
-
-Clawd Code integrates the [Cheshire Terminal](https://cheshireterminal.ai) Agent Arena — on-chain AI agent identity via Metaplex Core NFTs on Solana with ATOM reputation, Google A2A + Anthropic MCP discovery cards, and $CLAWD payment verification.
-
-```bash
-# Check API health
-clawd-code arena health
-
-# Mint your agent NFT (costs ~0.01 SOL in tx fees)
-clawd-code arena mint --wallet <YOUR_SOLANA_PUBKEY> --name "My Agent"
-
-# Register capabilities, A2A and MCP cards
-clawd-code arena register \
-  --wallet <YOUR_PUBKEY> \
-  --a2a https://my-agent.com/a2a \
-  --mcp https://my-agent.com/mcp \
-  --capabilities trading,research,solana
-
-# Fetch any agent's profile
-clawd-code arena fetch <assetAddress>
-
-# Submit a verified review (requires $CLAWD payment proof)
-clawd-code arena review <assetAddress> \
-  --tx <txSignature> \
-  --from <yourWallet> \
-  --score 95
-
-# View stored on-chain identity
-clawd-code arena status
-```
-
-| Subcommand | Description |
-| --- | --- |
-| `arena health` / `arena ping` | Check Cheshire Terminal API health |
-| `arena mint` | Mint agent NFT on Solana mainnet |
-| `arena register` | Register capabilities + A2A/MCP discovery cards |
-| `arena fetch <addr>` | Fetch any agent's on-chain profile |
-| `arena review <addr>` | Submit a verified ATOM reputation review |
-| `arena status` / `arena identity` | Show your stored on-chain identity |
-
-After minting, identity is saved to `~/.clawd-code/arena-identity.json` with `0600`
-permissions. Identity scheme: `svm://solana-mainnet/<metaplex-core-asset-address>`.
-
-$CLAWD mint: `8cHzQHUS2s2h8TzCmfqPKYiM4dSt4roa3n7MyRLApump`
 
 ## Development
 
